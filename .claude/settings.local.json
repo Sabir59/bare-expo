@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const p = require\\(''./node_modules/@expo/cli/package.json''\\); console.log\\(''version:'', p.version\\); console.log\\(''type:'', p.type\\)\")",
+      "Bash(node -e \"const p = require\\(''c:/Users/hp/Desktop/millionaire/bare-expo/node_modules/@expo/metro-config/package.json''\\); console.log\\(''version:'', p.version\\); console.log\\(''type:'', p.type\\)\")",
+      "Bash(mv features/auth/hooks/use-register-form.ts features/auth/hooks/use-sign-up-form.ts)",
+      "Bash(mv hooks/api/auth/useRegister.ts hooks/api/auth/useSignUp.ts)",
+      "Bash(mv features/auth/hooks/use-login-form.ts features/auth/hooks/use-sign-in-form.ts)",
+      "Bash(rm features/auth/hooks/use-sign-in-form.ts.bak)",
+      "Bash(mkdir -p \"app/\\(main\\)\")",
+      "Bash(cp \"app/\\(tabs\\)/_layout.tsx\" \"app/\\(main\\)/_layout.tsx\")",
+      "Bash(cp \"app/\\(tabs\\)/home.tsx\" \"app/\\(main\\)/home.tsx\")",
+      "Bash(cp \"app/\\(tabs\\)/explore.tsx\" \"app/\\(main\\)/explore.tsx\")",
+      "Bash(rm \"app/\\(tabs\\)/_layout.tsx\" \"app/\\(tabs\\)/home.tsx\" \"app/\\(tabs\\)/explore.tsx\")"
+    ]
+  }
+}
